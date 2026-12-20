@@ -4,93 +4,161 @@ An interactive **Excel dashboard** analysing sales, ratings and outlet performan
 
 ![Dashboard preview](dashboard.png)
 
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data_Analytics-Analysis-blue?style=for-the-badge)
+![Dashboard](https://img.shields.io/badge/Interactive-Dashboard-orange?style=for-the-badge)
+
 ## 📌 Project Overview
 
-| | |
+This project focuses on analyzing BlinkIT grocery sales data to identify business trends, evaluate outlet performance, and understand product category contributions.
+
+Using Microsoft Excel, I explored sales performance across different product categories, outlet types, outlet locations, and fat-content segments. An interactive dashboard was used to present key performance indicators (KPIs) and business insights in an easy-to-understand visual format.
+
+The main objective was to transform raw grocery sales data into meaningful insights that can support better business decision-making.
+
+## 🎯 Business Objectives
+
+- Analyze overall grocery sales performance.
+- Identify the highest-performing product categories.
+- Compare sales across different outlet types.
+- Understand sales distribution across outlet location tiers.
+- Analyze sales contribution by product fat content.
+- Evaluate outlet performance based on establishment year.
+- Identify data-quality issues and opportunities for improvement.
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
 |---|---|
-| **Tool** | Microsoft Excel (PivotTables, PivotCharts, Slicers, KPI cards) |
-| **Dataset** | 8,523 rows × 13 columns |
-| **Focus** | Sales performance by item type, fat content, outlet size, outlet location and outlet type |
+| Microsoft Excel | Data analysis and dashboard development |
+| Pivot Tables | Data summarization and aggregation |
+| Charts & Graphs | Data visualization |
+| Excel Formulas | Data preparation and analysis |
 
-## 🎯 Business Questions
+## 📊 Dataset Overview
 
-1. What are the total sales, average sales per item and average customer rating?
-2. Which item categories drive the most revenue?
-3. How do Low Fat and Regular products compare?
-4. Which outlet sizes, locations (tiers) and types perform best?
-5. How do sales vary by outlet establishment year?
+The dataset contains **8,523 records and 13 columns**, representing grocery item and outlet information.
 
-## 📊 Key KPIs
+Key attributes include:
 
-| Metric | Value |
-|---|---|
-| Total Sales | **1,201,681** |
-| Average Sales per Item | **140.99** |
-| Number of Items | **8,523** |
-| Average Rating | **3.97 / 5** |
+- Item Identifier
+- Item Type
+- Item Fat Content
+- Item Weight
+- Item Visibility
+- Outlet Identifier
+- Outlet Establishment Year
+- Outlet Location Type
+- Outlet Size
+- Outlet Type
+- Sales
+- Rating
 
-## 🔍 Key Insights
+## 📈 Key Performance Indicators (KPIs)
 
-- **Top categories:** Fruits & Vegetables (~178K) and Snack Foods (~175K) lead, followed by Household (~136K) and Frozen Foods (~119K).
-- **Fat content:** Low Fat items generate ~**65%** of sales (776K vs 425K for Regular).
-- **Outlet size:** Medium outlets contribute the most (~508K, ~42%), then Small (~445K) and High (~249K).
-- **Location:** Tier 3 cities lead (~472K), ahead of Tier 2 (~393K) and Tier 1 (~336K).
-- **Outlet type:** Supermarket Type1 accounts for ~**66%** of sales (~788K) — but average sales *per item* is almost identical across all outlet types (~140–142), so Type1's lead comes from **volume** (5,577 records), not higher-value items.
-- **Establishment year:** Outlets established in 2018 show the highest sales (~205K).
+| KPI | Result |
+|---|---:|
+| Total Sales | 1.20 Million |
+| Average Sales per Record | 140.99 |
+| Total Records | 8,523 |
+| Average Rating | 3.97 |
+| Unique Outlets | 10 |
+| Product Categories | 16 |
 
-> ⚠️ These are descriptive findings on a single dataset snapshot; they show patterns, not causes.
+*Note: Sales are reported in dataset units because the source file does not specify a currency.*
 
-## 🗂️ Dataset Description
+## 🔍 Business Questions & Key Insights
 
-| Column | Description |
-|---|---|
-| S.No. | Row number |
-| Item Fat Content | Low Fat / Regular |
-| Item Identifier | Unique product ID |
-| Item Type | Product category (16 types) |
-| Outlet Establishment Year | Year the outlet opened |
-| Outlet Identifier | Unique outlet ID |
-| Outlet Location Type | Tier 1 / Tier 2 / Tier 3 |
-| Outlet Size | Small / Medium / High |
-| Outlet Type | Grocery Store / Supermarket Type1–3 |
-| Item Visibility | Share of display area given to the item |
-| Item Weight | Weight of the item |
-| Sales | Sales value |
-| Rating | Customer rating |
+### 1. Which product categories generate the highest sales?
 
-## 🧹 Data Cleaning
+- Fruits and Vegetables generated approximately 178.12K in sales.
+- Snack Foods followed with approximately 175.43K.
+- These two categories were the leading sales contributors.
 
-- **Fat content labels** were inconsistent (`Low Fat`, `Low fat`, `low fat`) and standardised to **Low Fat**.
-- **Item Weight** has 1,463 missing values (~17%); these were left as-is since weight isn't used in the KPIs shown.
+### 2. Which outlet type contributes the most to total sales?
 
-## 📁 Repository Structure
+- Supermarket Type1 generated approximately 787.55K.
+- It contributed around 65.5% of total recorded sales.
+- It was the highest-contributing outlet format in the dataset.
 
-```
-blinkit-grocery-sales-dashboard/
-├── data/
-│   └── BlinkIT_Grocery_Data_Excel.xlsx   # data + pivot tables + dashboard
-├── images/
-│   └── dashboard.png                     # dashboard screenshot
-├── README.md
-└── .gitignore
-```
+### 3. Which location tier has the highest sales?
 
-## ▶️ How to Use
+- Tier 3 recorded approximately 472.13K in sales.
+- Tier 2 and Tier 1 followed.
+- Tier 3 had the highest total sales contribution among the three location tiers.
 
-1. Download `data/BlinkIT_Grocery_Data_Excel.xlsx`.
-2. Open it in **Microsoft Excel** (slicers need Excel 2013 or later; desktop Excel recommended).
-3. Go to the **Dashboard** sheet and use the slicers to filter.
-4. The **Sheet Design** sheet holds the pivot tables behind each chart.
+### 4. How does fat content affect sales distribution?
 
-## 🛠️ Skills Demonstrated
+- Low Fat products contributed approximately 64.6% of total sales.
+- Regular products accounted for the remaining sales contribution.
 
-Data cleaning · PivotTables · PivotCharts · Slicers · KPI design · Dashboard layout · Business storytelling
+### 5. Which outlet establishment year recorded the highest sales?
 
-## 👤 Author
+- Outlets established in 2018 recorded approximately 204.52K in sales.
+- This represents sales grouped by outlet establishment year, not a transaction-wise yearly trend.
 
-**Abhinav** — B.E. Biotechnology Engineering, UIET, Panjab University
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username)
+## 🧹 Data Cleaning & Quality Checks
 
-## 🙏 Acknowledgements
+During the analysis, the following data-quality observations were identified:
 
-Dataset source: _add the original source/link here (e.g. Kaggle or course instructor)_.
+- Found 1,463 missing values in the Item Weight column.
+- Standardized inconsistent Item Fat Content labels, including "Low Fat", "Low fat", and "low fat".
+- Checked the dataset for duplicate records.
+- No exact duplicate rows were identified.
+- Reviewed categorical fields to ensure consistent grouping and reporting.
+
+## 💡 Business Recommendations
+
+Based on the analysis, the following actions could be explored:
+
+1. **Product Strategy:** Review inventory availability and merchandising for Fruits and Vegetables and Snack Foods.
+2. **Outlet Performance:** Investigate the factors contributing to Supermarket Type1's high sales contribution.
+3. **Location Strategy:** Evaluate Tier 3 outlet performance alongside outlet count, footfall, and sales per outlet.
+4. **Product Segmentation:** Explore Low Fat product sales across different categories and outlets.
+5. **Data Quality:** Improve data completeness by investigating missing item weights and standardizing categorical values.
+
+These recommendations should be validated using additional information such as profit margins, inventory, footfall, and transaction dates.
+
+## 📊 Dashboard Features
+
+The Excel dashboard provides visual analysis of:
+
+- Overall sales performance
+- Average sales and customer ratings
+- Sales by item category
+- Sales by outlet type
+- Sales by location tier
+- Sales by fat content
+- Outlet establishment year analysis
+- Outlet size analysis
+
+## 🚀 Skills Demonstrated
+
+- Data Analysis
+- Data Cleaning
+- Exploratory Data Analysis
+- Microsoft Excel
+- Pivot Tables
+- Data Visualization
+- Dashboard Reporting
+- Business Intelligence
+- Business Problem-Solving
+- Data Interpretation
+
+## 📌 Conclusion
+
+This project demonstrates how Microsoft Excel can be used to analyze retail sales data, identify important business patterns, and communicate insights through interactive dashboards.
+
+The analysis highlights the leading product categories, outlet formats, location tiers, and product segments while identifying opportunities to improve data quality and business reporting.
+
+**The key learning from this project was understanding how to translate raw business data into meaningful insights that support data-driven decision-making.**
+
+---
+
+### 👨‍💻 Author
+
+**Abhinav Singh**
+
+Aspiring Data Analyst | Excel | SQL | Power BI | Python
+
+*If you found this project useful, feel free to explore the repository and share your feedback.*
