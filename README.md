@@ -2,7 +2,7 @@
 
 An interactive **Excel dashboard** analysing sales, ratings and outlet performance for a Blinkit-style grocery dataset (8,523 records). Built with PivotTables, PivotCharts and Slicers to answer: *what sells, where, and through which kind of outlet?*
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](images/dashboard.png)
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-Analysis-blue?style=for-the-badge)
